@@ -35,14 +35,37 @@
 
 If you want to communicate with me, you can check out the links here. I'm open to technical discussions, casual chats, or anything in between!
 
-[![](https://img.shields.io/badge/Blog-shimuguyue.love-FF77CC?logo=readthedocs)](https://shimuguyue.love)
-[![](https://img.shields.io/badge/Codeforces-ShimuGuyue-1F8ACB?logo=codeforces)](https://codeforces.com/profile/ShimuGuyue)
-[![](https://img.shields.io/badge/Bilibili-石木古月-00A1D6?logo=bilibili)](https://space.bilibili.com/490341270)
-[![](https://img.shields.io/badge/GitHub-ShimuGuyue-181717?logo=github)](https://github.com/ShimuGuyue)<br>
-[![](https://img.shields.io/badge/Email-shimuguyue513@qq.com-EA4335?logo=gmail)](mailto:shimuguyue513@qq.com)
-[![](https://img.shields.io/badge/QQ-石木古月-1EBAFC?logo=qq)](https://github.com/ShimuGuyue/ShimuGuyue/blob/main/images/QQ.png)
-[![](https://img.shields.io/badge/WeChat-石木古月-07C160?logo=wechat&logoColor=wechat)](https://github.com/ShimuGuyue/ShimuGuyue/blob/main/images/WeChat.png)
-[![](https://img.shields.io/badge/Telegram-ShimuGuyue-26A5E4?logo=telegram)](https://t.me/ShimuGuyue)
+<p>
+  <a href="https://shimuguyue.love" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/Blog-shimuguyue.love-FF77CC?logo=readthedocs" alt="Blog" />
+  </a>
+  <a href="https://codeforces.com/profile/ShimuGuyue" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/Codeforces-ShimuGuyue-1F8ACB?logo=codeforces" alt="Codeforces" />
+  </a>
+  <a href="https://space.bilibili.com/490341270" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/Bilibili-石木古月-00A1D6?logo=bilibili" alt="Bilibili" />
+  </a>
+  <a href="https://github.com/ShimuGuyue" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/GitHub-ShimuGuyue-181717?logo=github" alt="GitHub" />
+  </a>
+</p>
+
+<p>
+  <a href="mailto:shimuguyue513@qq.com" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/Email-shimuguyue513@qq.com-EA4335?logo=gmail" alt="Email" />
+  </a>
+  <a href="https://github.com/ShimuGuyue/ShimuGuyue/blob/main/images/QQ.png" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/QQ-石木古月-1EBAFC?logo=qq" alt="QQ" />
+  </a>
+  <a href="https://github.com/ShimuGuyue/ShimuGuyue/blob/main/images/WeChat.png" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/WeChat-石木古月-07C160?logo=wechat&logoColor=wechat" alt="WeChat" />
+  </a>
+  <a href="https://t.me/ShimuGuyue" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/Telegram-ShimuGuyue-26A5E4?logo=telegram" alt="Telegram" />
+  </a>
+</p>
+
+
 
 >   My life motto:
 >
