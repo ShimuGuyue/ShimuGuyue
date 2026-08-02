@@ -21,7 +21,7 @@
     ***Shell*** will be very helpful for better scripting.<br>
     ***Python*** is the same; what's more, it's so important for AI development.<br>
     When I use Unity, ***C#*** is must.<br>
-    ~~By the way, I dislike Java (not just) a little.~~
+    ~~By the way, I dislike Java a little(not just a little).~~
 
 ## Hobbies
 
