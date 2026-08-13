@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Consolas&weight=800&size=24&letterSpacing=&pause=1000&color=FF9EC8&repeat=false&width=650&lines=Nice+to+meet+you!+I'm+ShimuGuyue%2C+a+free+soul!">
+  <h1>Hi! I'm ShimuGuyue. 💘</h1>
 </div>
 
 ## Identity
@@ -16,6 +16,9 @@
 +   I use ***C++*** to code because of its high execution speed and flexible memory management.<br>
     ***CMake*** is really a great tool for project management.<br>
     I use **Visual Studio** on Windows and **VS Code** anywhere.
+
++   ***AI*** is becoming increasingly important in today's development tasks, and I use the ***CLI*** for AI-assisted development.<br>
+    The capabilities of AI are so strong that I employ it to write nearly all front‑end code and the majority of back‑end code, though important sections still need manual oversight.
 
 +   In the near future, I'd be glad to study some new programming languages.<br>
     ***Shell*** will be very helpful for better scripting.<br>
